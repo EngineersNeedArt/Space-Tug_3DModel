@@ -234,7 +234,7 @@ Masking the exterior of the space tug model was much more straight forward and c
 <img width="600" src="https://github.com/EngineersNeedArt/Space-Tug_3DModel/blob/5c82c8ddf437002ab1437e015ddbee9b2c240bea/print_images/Space%20Tug%20-%20Exterior%20Bright%20Color.jpeg" alt="Bright colors on the exterior.">
 </p>
 
-A trick I wanted to experiment with involves painting the panels of the model rather vivid colors. But then using successive coats of gray paint form the air brush to keep toning the colors down. This gives you a kind of under-color and adds some variety and "color temperature" to the otherwise plain panels of the exterior.
+A trick I wanted to experiment with involves painting the panels of the model rather vivid colors. But then using successive coats of gray paint from the air brush to keep toning the colors down. This gives you a kind of under-color and adds some variety and "color temperature" to the otherwise plain panels of the exterior.
 
 <p align="center">
 <img width="600" src="https://github.com/EngineersNeedArt/Space-Tug_3DModel/blob/5c82c8ddf437002ab1437e015ddbee9b2c240bea/print_images/Space%20Tug%20-%20Exterior%20Tone%20Down%201.jpeg" alt="Colors being toned down on the exterior.">
@@ -290,7 +290,7 @@ I have mixed feelings about the result. I wish in fact you could not see the LED
 <img width="600" src="https://github.com/EngineersNeedArt/Space-Tug_3DModel/blob/5e52b191e44e4e5badc3420985ed57513f48c813/print_images/Space%20Tug%20-%20Ceiling%20LEDs2.jpeg" alt="LEDs installed in ceiling recesses.">
 </p>
 
-Foe cabin lighting I had added the two protrusions in the ceiling for just such a purpose. I liked the red interior lighting I had seen in a few 1970's artist's concepts of the space tug (Robert McCall, for example) and it also reminded me of a few scenes again from "2001: A Space Odyssey". I thought also that a warm white light might be interesting so I installed both colors of LEDs on separate circuits.
+For cabin lighting I had added the two protrusions in the ceiling for just such a purpose. I liked the red interior lighting I had seen in a few 1970's artist's concepts of the space tug (Robert McCall, for example) and it also reminded me of a few scenes again from "2001: A Space Odyssey". I thought also that a warm white light might be interesting so I installed both colors of LEDs on separate circuits.
 
 <p align="center">
 <img width="600" src="https://github.com/EngineersNeedArt/Space-Tug_3DModel/blob/5e52b191e44e4e5badc3420985ed57513f48c813/print_images/Space%20Tug%20-%20Ceilng%20LEDs.jpeg" alt="Kristal Klear again used.">
