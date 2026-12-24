@@ -86,7 +86,7 @@ If you only want to print the model, use the files in [STL_mm](STL_mm/). If you 
 
   * **Selection:** select just the objects you want to print and turn on Selection Only. The Blender files also contain cutters (used to cut openings in other objects), cameras and other objects that should not be printed.
 
-  * **Exterior:** include the `05 radiator` object. Without it, you get two bare, thin-walled recesses on the port and starboard sides.
+  * **Exterior:** select all of these objects: `00 outer skin`, `02 window frame`, `03 anti-glare`, `03 headlight` and `05 radiator`. If you export only the outer skin, the windows, the ribbed panel below them, the headlights and the radiators will be missing.
 
   * **Interior:** export from SpaceTug_Interior_fixed.blend. In the original SpaceTug_Interior.blend the object that cuts the closet openings (`20 wall closet CUTTER`) is inside-out, and slicer software may seal the closets closed when it "repairs" the model. To fix the original yourself, select that object, enter Edit Mode, press A and then Shift+N.
 
