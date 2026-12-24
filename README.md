@@ -52,7 +52,7 @@ Here I list the Blender files and what parts they contain:
 
   * SpaceTug_Interior.blend
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*Contains the space tug interior. Export and print.*
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*Contains the space tug interior. Use SpaceTug_Interior_fixed.blend instead if you plan to export it (see [Exporting from Blender](#exporting-from-blender)).*
 
   * SpaceTug_Stand.blend
 
@@ -68,7 +68,7 @@ The STL files in the [STL_mm](STL_mm/) folder are ready to print at 1/48 scale. 
 
 The scale I chose for my space tug is about 1/48 scale. Since the space tug was never actually built, I could kind of make up whatever size I wanted for it. I noted that the Space Shuttle could accommodate a cylindrical payload with a maximum of 4.6 meters in diameter. I think therefore I chose something like 4.5 meters or about 15 feet for the diameter of my space tug.
 
-At 1/48 scale the resulting model has a diameter of about 94 millimeters. The Blender files, and the original STL files alongside them, are modeled in meters at the full size of the space tug. Slicers generally assume millimeters, so those files need to be scaled up 2083.33% (1000 ÷ 48) to print at 1/48. If you export your own STL files from Blender, set the export scale to 20.8333 to match the files in STL_mm. Whatever scale you choose, use it for all the parts that you print so that they fit together.
+At 1/48 scale the resulting model has a diameter of about 94 millimeters. The Blender files, and the original STL files alongside them, are modeled in meters at the full size of the space tug. Slicers generally assume millimeters, so those files need to be scaled up 2083.33% (1000 ÷ 48) to print at 1/48. To export your own, see [Exporting from Blender](#exporting-from-blender). Whatever scale you choose, use it for all the parts that you print so that they fit together.
 
 By the way, having chosen the 1/48 scale meant I needed a larger resin printer than the one I had at the time. Oh well.
 
@@ -77,6 +77,20 @@ Also, by the way, choosing a scale ended up solving some other issues down the r
 If you have a printer capable of printing larger, you could scale the model up. You may find however that at larger scales expected detail is lacking.
 
 Finally, I did not have any appropriate "shirt sleeve" astronauts for my space tug. Searching around the internet I did find a woman with a camera and a standing man that I scaled to about 1/48. Since they were not my creation I have not included them here. I wish I had the skill to model people and could have included astronauts.
+
+### Exporting from Blender
+
+If you only want to print the model, use the files in [STL_mm](STL_mm/). If you change something in Blender and export your own STL files:
+
+  * **Scale:** set Scale to 20.8333 in the STL export options. The Blender files are in meters, so this gives you millimeters at 1/48 scale. Blender does not store this in the file, so check it each time.
+
+  * **Selection:** select just the objects you want to print and turn on Selection Only. The Blender files also contain cutters (used to cut openings in other objects), cameras and other objects that should not be printed.
+
+  * **Exterior:** include the `05 radiator` object. Without it, you get two bare, thin-walled recesses on the port and starboard sides.
+
+  * **Interior:** export from SpaceTug_Interior_fixed.blend. In the original SpaceTug_Interior.blend the object that cuts the closet openings (`20 wall closet CUTTER`) is inside-out, and slicer software may seal the closets closed when it "repairs" the model. To fix the original yourself, select that object, enter Edit Mode, press A and then Shift+N.
+
+The files in STL_mm also have some small mesh gaps closed that are still present in the Blender files, so your slicer may report that a fresh export needs repair. Check the slice preview before you print.
 
 ### Proposed Space Tug of 1970, 1971
 
