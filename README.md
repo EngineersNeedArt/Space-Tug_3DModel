@@ -64,11 +64,11 @@ Here I list the Blender files and what parts they contain:
 
 ### Printing
 
-Scale, as far as I know, is not solved with 3D prints. It seems regardless of the scale I specify in the Blender files, the exported STL files, when brought into a slicer application, are some other scale. They are consistent between the parts and files I have included here though. So if you scale an object exported from one Blender file and print it, another object from another file, scaled the same amount, will print at a size compatible with the first object.
+The STL files in the [STL_mm](STL_mm/) folder are ready to print at 1/48 scale. Their units are millimeters, so import them into your slicer application at 100% — no scaling needed. If your slicer asks what units the files are in, choose millimeters.
 
 The scale I chose for my space tug is about 1/48 scale. Since the space tug was never actually built, I could kind of make up whatever size I wanted for it. I noted that the Space Shuttle could accommodate a cylindrical payload with a maximum of 4.6 meters in diameter. I think therefore I chose something like 4.5 meters or about 15 feet for the diameter of my space tug.
 
-At 1/48 scale the resulting model would have a diameter of about 93 millimeters. When I pull the exterior STL object into the CHITUBOX slicer, I determined I needed to scale it up 2083.33%. It is an odd amount, and not critical. But whatever scale you choose, use that for all other parts that you print to maintain the same relative scale.
+At 1/48 scale the resulting model has a diameter of about 94 millimeters. The Blender files, and the original STL files alongside them, are modeled in meters at the full size of the space tug. Slicers generally assume millimeters, so those files need to be scaled up 2083.33% (1000 ÷ 48) to print at 1/48. If you export your own STL files from Blender, set the export scale to 20.8333 to match the files in STL_mm. Whatever scale you choose, use it for all the parts that you print so that they fit together.
 
 By the way, having chosen the 1/48 scale meant I needed a larger resin printer than the one I had at the time. Oh well.
 
